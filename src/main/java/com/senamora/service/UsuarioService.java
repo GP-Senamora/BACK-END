@@ -1,9 +1,9 @@
 package com.senamora.service;
 
 import com.senamora.exception.ApiExcecao;
-import com.senamora.model.Interesse;
-import com.senamora.model.Preferencia;
-import com.senamora.model.Usuario;
+import com.senamora.Entitys.Interesse;
+import com.senamora.Entitys.Preferencia;
+import com.senamora.Entitys.Usuario;
 import com.senamora.repository.CombinacaoRepository;
 import com.senamora.repository.CurtidaRepository;
 import com.senamora.repository.InteresseRepository;

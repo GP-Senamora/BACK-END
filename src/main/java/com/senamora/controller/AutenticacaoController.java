@@ -1,6 +1,6 @@
 package com.senamora.controller;
 
-import com.senamora.model.Usuario;
+import com.senamora.Entitys.Usuario;
 import com.senamora.service.AutenticacaoService;
 import com.senamora.service.UsuarioService;
 import io.swagger.v3.oas.annotations.tags.Tag;

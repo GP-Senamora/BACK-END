@@ -1,6 +1,6 @@
 package com.senamora.repository;
 
-import com.senamora.model.Curtida;
+import com.senamora.Entitys.Curtida;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
