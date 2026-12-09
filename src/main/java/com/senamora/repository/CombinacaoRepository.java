@@ -1,6 +1,6 @@
 package com.senamora.repository;
 
-import com.senamora.model.match;
+import com.senamora.Entitys.match;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

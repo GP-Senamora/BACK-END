@@ -1,6 +1,6 @@
 package com.senamora.repository;
 
-import com.senamora.model.Interesse;
+import com.senamora.Entitys.Interesse;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface InteresseRepository extends JpaRepository<Interesse, Long> {

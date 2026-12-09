@@ -1,4 +1,4 @@
-package com.senamora.model;
+package com.senamora.Entitys;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
